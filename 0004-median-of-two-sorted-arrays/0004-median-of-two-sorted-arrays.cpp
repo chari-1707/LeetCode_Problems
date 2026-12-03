@@ -25,6 +25,5 @@ public:
             else lo = mid1 + 1;
         }
         return 0;
-        // T.C : O(min{log(m) , log(n)}) --> O(min{log(m+n)})
     }
 };
