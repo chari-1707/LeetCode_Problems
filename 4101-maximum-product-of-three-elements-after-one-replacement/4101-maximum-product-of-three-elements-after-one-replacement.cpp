@@ -22,63 +22,22 @@ public:
         long long ans = 0;
         int n = nums.size();
 
-        int non = 0;
-        int nop = 0;
-
-        for (auto ele : nums) {
-            if (ele > 0)
-                nop++;
-            else
-                non++;
+        for (auto& ele : nums) {
+            if (ele < 0)
+                ele *= -1;
         }
-
-        long long maxi = *max_element(begin(nums), end(nums));
-        long long mini = *min_element(begin(nums), end(nums));
-
-        long long smin = INT_MAX;
-        for (auto ele : nums) {
-            if (ele <= smin && ele != mini) {
-                smin = ele;
-            }
-        }
-
-        if (smin == INT_MAX) {
-            smin = mini;
-        }
-
+        long long maxi = INT_MIN;
         long long smax = INT_MIN;
         for (auto ele : nums) {
-            if (ele >= smax && ele != maxi) {
+            if (ele >= maxi) {
+                smax = maxi;
+                maxi = ele;
+            } else if (ele > smax) {
                 smax = ele;
             }
         }
 
-        if (smax == INT_MIN) {
-            smax = maxi;
-        }
-
-        if (nop == n) {
-            ans = 100000 * 1LL * maxi * smax;
-        } else if (non == n) {
-            ans = 100000 * 1LL * mini * smin;
-        } else {
-            for (auto& ele : nums) {
-                if (ele < 0)
-                    ele *= -1;
-            }
-            maxi = INT_MIN;
-            smax = INT_MIN;
-            for (auto ele : nums) {
-                if (ele >= maxi) {
-                    smax = maxi;
-                    maxi = ele;
-                } else if (ele > smax) {
-                    smax = ele;
-                }
-            }
-
-            ans = 1LL * maxi * smax * 100000;
-        }
+        ans = 1LL * maxi * smax * 100000;
 
         return ans;
     }
