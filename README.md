@@ -4,10 +4,12 @@
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/chari-1707/LeetCode_Problems/tree/master/0048-rotate-image) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/chari-1707/LeetCode_Problems/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/chari-1707/LeetCode_Problems/tree/master/0048-rotate-image) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/chari-1707/LeetCode_Problems/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -21,4 +23,8 @@
 |  |
 | ------- |
 | [1954-replace-all-digits-with-characters](https://github.com/chari-1707/LeetCode_Problems/tree/master/1954-replace-all-digits-with-characters) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/chari-1707/LeetCode_Problems/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
