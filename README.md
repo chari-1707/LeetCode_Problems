@@ -11,6 +11,7 @@
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/chari-1707/LeetCode_Problems/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/chari-1707/LeetCode_Problems/tree/master/0048-rotate-image) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/chari-1707/LeetCode_Problems/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
