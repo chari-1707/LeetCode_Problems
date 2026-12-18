@@ -8,6 +8,7 @@
 | [0048-rotate-image](https://github.com/chari-1707/LeetCode_Problems/tree/master/0048-rotate-image) |
 | [0090-subsets-ii](https://github.com/chari-1707/LeetCode_Problems/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/chari-1707/LeetCode_Problems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chari-1707/LeetCode_Problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/chari-1707/LeetCode_Problems/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
 |  |
@@ -52,6 +53,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/chari-1707/LeetCode_Problems/tree/master/0023-merge-k-sorted-lists) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/chari-1707/LeetCode_Problems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chari-1707/LeetCode_Problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -72,8 +74,14 @@
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/chari-1707/LeetCode_Problems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chari-1707/LeetCode_Problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/chari-1707/LeetCode_Problems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chari-1707/LeetCode_Problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chari-1707/LeetCode_Problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 <!---LeetCode Topics End-->
