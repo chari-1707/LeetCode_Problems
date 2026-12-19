@@ -23,6 +23,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/chari-1707/LeetCode_Problems/tree/master/0148-sort-list) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/chari-1707/LeetCode_Problems/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## String
 |  |
@@ -36,6 +37,7 @@
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/chari-1707/LeetCode_Problems/tree/master/0031-next-permutation) |
+| [0148-sort-list](https://github.com/chari-1707/LeetCode_Problems/tree/master/0148-sort-list) |
 ## Backtracking
 |  |
 | ------- |
@@ -48,12 +50,14 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/chari-1707/LeetCode_Problems/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/chari-1707/LeetCode_Problems/tree/master/0148-sort-list) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/chari-1707/LeetCode_Problems/tree/master/0023-merge-k-sorted-lists) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/chari-1707/LeetCode_Problems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chari-1707/LeetCode_Problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/chari-1707/LeetCode_Problems/tree/master/0148-sort-list) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -62,6 +66,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/chari-1707/LeetCode_Problems/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/chari-1707/LeetCode_Problems/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
