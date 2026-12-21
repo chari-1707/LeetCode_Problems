@@ -6,6 +6,7 @@
 | ------- |
 | [0031-next-permutation](https://github.com/chari-1707/LeetCode_Problems/tree/master/0031-next-permutation) |
 | [0048-rotate-image](https://github.com/chari-1707/LeetCode_Problems/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/chari-1707/LeetCode_Problems/tree/master/0053-maximum-subarray) |
 | [0090-subsets-ii](https://github.com/chari-1707/LeetCode_Problems/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/chari-1707/LeetCode_Problems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chari-1707/LeetCode_Problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -57,6 +58,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/chari-1707/LeetCode_Problems/tree/master/0023-merge-k-sorted-lists) |
+| [0053-maximum-subarray](https://github.com/chari-1707/LeetCode_Problems/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/chari-1707/LeetCode_Problems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chari-1707/LeetCode_Problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/chari-1707/LeetCode_Problems/tree/master/0148-sort-list) |
@@ -96,4 +98,8 @@
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/chari-1707/LeetCode_Problems/tree/master/0142-linked-list-cycle-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/chari-1707/LeetCode_Problems/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
