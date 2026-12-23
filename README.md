@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/chari-1707/LeetCode_Problems/tree/master/0031-next-permutation) |
+| [0047-permutations-ii](https://github.com/chari-1707/LeetCode_Problems/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/chari-1707/LeetCode_Problems/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/chari-1707/LeetCode_Problems/tree/master/0053-maximum-subarray) |
 | [0090-subsets-ii](https://github.com/chari-1707/LeetCode_Problems/tree/master/0090-subsets-ii) |
@@ -24,6 +25,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/chari-1707/LeetCode_Problems/tree/master/0047-permutations-ii) |
 | [0148-sort-list](https://github.com/chari-1707/LeetCode_Problems/tree/master/0148-sort-list) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/chari-1707/LeetCode_Problems/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## String
@@ -43,6 +45,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/chari-1707/LeetCode_Problems/tree/master/0047-permutations-ii) |
 | [0090-subsets-ii](https://github.com/chari-1707/LeetCode_Problems/tree/master/0090-subsets-ii) |
 ## Bit Manipulation
 |  |
