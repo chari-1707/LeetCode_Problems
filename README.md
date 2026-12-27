@@ -12,6 +12,7 @@
 | [0090-subsets-ii](https://github.com/chari-1707/LeetCode_Problems/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/chari-1707/LeetCode_Problems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chari-1707/LeetCode_Problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0119-pascals-triangle-ii](https://github.com/chari-1707/LeetCode_Problems/tree/master/0119-pascals-triangle-ii) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/chari-1707/LeetCode_Problems/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
 |  |
@@ -112,6 +113,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/chari-1707/LeetCode_Problems/tree/master/0053-maximum-subarray) |
+| [0119-pascals-triangle-ii](https://github.com/chari-1707/LeetCode_Problems/tree/master/0119-pascals-triangle-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
