@@ -17,6 +17,7 @@
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/chari-1707/LeetCode_Problems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/chari-1707/LeetCode_Problems/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/chari-1707/LeetCode_Problems/tree/master/0048-rotate-image) |
 | [0319-bulb-switcher](https://github.com/chari-1707/LeetCode_Problems/tree/master/0319-bulb-switcher) |
