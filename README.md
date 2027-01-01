@@ -13,6 +13,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/chari-1707/LeetCode_Problems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chari-1707/LeetCode_Problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0119-pascals-triangle-ii](https://github.com/chari-1707/LeetCode_Problems/tree/master/0119-pascals-triangle-ii) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/chari-1707/LeetCode_Problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/chari-1707/LeetCode_Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/chari-1707/LeetCode_Problems/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
@@ -112,6 +113,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/chari-1707/LeetCode_Problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chari-1707/LeetCode_Problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/chari-1707/LeetCode_Problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
