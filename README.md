@@ -38,6 +38,7 @@
 ## String
 |  |
 | ------- |
+| [1904-second-largest-digit-in-a-string](https://github.com/chari-1707/LeetCode_Problems/tree/master/1904-second-largest-digit-in-a-string) |
 | [1954-replace-all-digits-with-characters](https://github.com/chari-1707/LeetCode_Problems/tree/master/1954-replace-all-digits-with-characters) |
 ## Matrix
 |  |
@@ -94,6 +95,7 @@
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/chari-1707/LeetCode_Problems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0142-linked-list-cycle-ii](https://github.com/chari-1707/LeetCode_Problems/tree/master/0142-linked-list-cycle-ii) |
+| [1904-second-largest-digit-in-a-string](https://github.com/chari-1707/LeetCode_Problems/tree/master/1904-second-largest-digit-in-a-string) |
 ## Tree
 |  |
 | ------- |
